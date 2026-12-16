@@ -1,7 +1,7 @@
 import { profile } from '@/content/profile';
 import { EmailButton } from '@/components/ui/EmailButton';
 import { CornerLabel } from '@/components/ui/CornerLabel';
-import { HeroPoster } from '@/components/scene/HeroPoster';
+import { HeroVisual } from '@/components/scene/HeroVisual';
 
 export function Hero() {
   return (
@@ -31,7 +31,9 @@ export function Hero() {
           </div>
         </div>
         <div className="lg:col-span-5">
-          <HeroPoster className="mx-auto max-w-[520px]" />
+          <div className="mx-auto max-w-[520px]">
+            <HeroVisual />
+          </div>
         </div>
       </div>
       <a
